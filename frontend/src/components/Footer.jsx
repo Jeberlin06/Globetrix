@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import globetrixLogo from '../assets/globetrix-logo.jpg';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = `${import.meta.env.VITE_API_URL || 'https://globetrix.onrender.com'}/api`;
 
 export default function Footer() {
   const [email, setEmail] = useState('');
